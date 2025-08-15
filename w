@@ -1,6 +1,4 @@
--- AI Aimbot V1 (No GUI)
--- Executor-ready
-
+-- AI Aimbot V1 (Always Enabled, No GUI)
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local LocalPlayer = Players.LocalPlayer
@@ -9,7 +7,7 @@ local Camera = workspace.CurrentCamera
 -- Configuration
 local Aimbot = {}
 Aimbot.Settings = {
-    Enabled = true,       -- Toggle on/off
+    Enabled = true,       -- Always enabled
     FOV = 100,            -- Field of view radius
     Smoothness = 0.25,    -- Lower is faster
     TargetPart = "Head",  -- Part to aim at
@@ -49,9 +47,4 @@ RunService.RenderStepped:Connect(function()
     end
 end)
 
--- Toggle example: toggle via global function
-getgenv().ToggleAimbot = function(state)
-    Aimbot.Settings.Enabled = state
-end
-
-print("AI Aimbot V1 Loaded. Use ToggleAimbot(true/false) to enable or disable.")
+print("AI Aimbot V1 Loaded (Always Enabled)")
